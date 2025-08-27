@@ -1,0 +1,309 @@
+body, html, #root, .app {
+  margin: 0;
+  padding: 0;
+  background: #121212; /* Dark gray background */
+  color: #e0e0e0;
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+}
+
+.app {
+  max-width: 1000px;
+  margin: auto;
+  padding: 2rem;
+}
+#Logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 180px;           /* Adjust size as per your logo */
+  height: 180px;
+  background: linear-gradient(135deg, #222 60%, #444 100%);
+  border: 2px solid white;
+  border-radius: 50%;     /* Make it round */
+  box-shadow: 0 0 25px 5px #00fff0, 0 0 50px 15px #41e0ff inset; /* Outer and inner glow */
+  position: relative;
+  overflow: hidden;       /* Hide sheen overflow */
+}
+
+/* Optional: Add a sheen shine using a pseudo-element */
+#Logo::before {
+  content: "";
+  position: absolute;
+  top: -60%;
+  left: -60%;
+  width: 120%;
+  height: 60%;
+  background: linear-gradient(120deg, rgba(255,255,255,0.5) 0%, rgba(255,255,255,0.01) 100%);
+  transform: rotate(25deg);
+  pointer-events: none;
+  filter: blur(1.5px);
+  animation: shine 2.5s linear infinite;
+}
+
+@keyframes shine {
+  0% {
+    top: -60%;
+    left: -60%;
+  }
+  100% {
+    top: 100%;
+    left: 100%;
+  }
+}
+
+
+h1, h2, h3 {
+  font-weight: 700;
+  color: #f5f5f5;
+}
+
+h1 {
+  font-size: 3.5rem;
+  text-align: center;
+  letter-spacing: 1.2px;
+  margin-bottom: 0.2rem;
+}
+
+h2 {
+  border-bottom: 2px solid #444;
+  padding-bottom: 0.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 1rem;
+}
+
+.hero p {
+  font-size: 1.5rem;
+  margin-top: 1rem;
+  font-weight: 500;
+  color: #bbb;
+}
+
+.btn {
+  margin-top: 2rem;
+  padding: 0.8rem 2rem;
+  border: 2px solid #888;
+  background: none;
+  color: #eee;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: inline-block;
+  border-radius: 6px;
+  box-shadow: none;
+}
+
+.btn:hover {
+  background: #444;
+  border-color: #aaa;
+  color: #fff;
+}
+
+.project-list {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.project-card {
+  background: #1e1e1e;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.7);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.9);
+}
+
+.btn-small {
+  font-size: 0.9rem;
+  padding: 0.4rem 1rem;
+  border: 1.5px solid #888;
+  display: inline-block;
+  border-radius: 6px;
+  color: #ddd;
+  margin-top: 0.5rem;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.btn-small:hover {
+  background: #555;
+  border-color: #aaa;
+  color: #fff;
+}
+
+/* --- Modern Categorized Card Skills Section --- */
+.skills-section {
+  margin-bottom: 3rem;
+}
+
+.skills-section h2 {
+  margin-bottom: 1.8rem;
+  color: #fff;
+}
+
+.skills-category-card {
+  background: #181A1B;
+  margin-bottom: 2rem;
+  border-radius: 12px;
+  padding: 1.5rem 1.2rem;
+  box-shadow: 0 2px 12px #0003;
+  border: 1.5px solid #242527;
+}
+
+.skills-category-title {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  font-weight: 700;
+  color: #fff;
+  font-size: 1.35rem;
+  margin-bottom: 1rem;
+}
+
+.category-icon {
+  font-size: 1.4rem;
+}
+
+.skills-count {
+  margin-left: auto;
+  color: #bbb;
+  font-size: 1rem;
+  font-weight: 500;
+  border-radius: 20px;
+  padding: 0.15rem 0.9rem;
+  background: #101112;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 1.5rem;
+}
+
+.skill-card {
+  background: #101112;
+  border: 1px solid #232729;
+  border-radius: 10px;
+  padding: 1rem 1.2rem;
+  min-width: 220px;
+  max-width: 320px;
+  margin-bottom: 1rem;
+  flex: 1 1 220px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  transition: border 0.2s;
+}
+
+.skill-card:hover {
+  border-color: #444;
+}
+
+.skill-name-row {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.skill-name {
+  color: #f2f2f2;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.skill-badge {
+  font-size: 0.85rem;
+  color: #fff;
+  border-radius: 12px;
+  padding: 0.18rem 0.85rem;
+  font-weight: 600;
+  margin-left: 0.2rem;
+  background: #64748b;
+  box-shadow: 0 2px 8px #0001;
+  text-transform: capitalize;
+}
+.skill-badge.advanced {
+  background: #2563eb;
+}
+.skill-badge.expert {
+  background: #22c55e;
+}
+.skill-badge.intermediate {
+  background: #d97706;
+}
+.skill-badge.beginner {
+  background: #64748b;
+}
+
+.skill-experience {
+  color: #888;
+  font-size: 0.96rem;
+  margin-left: 0.1rem;
+}
+
+/* Timeline/Experience */
+.timeline {
+  max-width: 700px;
+  margin: auto;
+}
+
+.timeline-item {
+  background: #1e1e1e;
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.8);
+  margin-bottom: 1.2rem;
+  color: #ddd;
+}
+
+.timeline-item h3 {
+  margin-top: 0;
+}
+
+/* Contact Section */
+.contact p {
+  text-align: center;
+  font-size: 1.1rem;
+}
+
+.contact a {
+  color: #bbb;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.contact a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+/* Responsive tweaks */
+@media (max-width: 800px) {
+  .app {
+    padding: 1rem;
+  }
+  .project-list, .skills-list {
+    grid-template-columns: 1fr !important;
+    flex-direction: column;
+  }
+  .project-card, .skill-card {
+    min-width: unset;
+    max-width: unset;
+  }
+}
